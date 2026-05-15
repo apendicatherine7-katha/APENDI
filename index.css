@@ -1,0 +1,54 @@
+.ka {
+    background-color: burlywood;
+    background-image: url(patry.jpg);
+    background-repeat: no-repeat;
+    background-blend-mode: lighten;
+    background-size: cover;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.ca {
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+
+.S {
+    corner-block-end-shape: initial;
+    font-display: block;
+}
+
+.t {
+    color: black;
+    font-style: oblique;
+}
+
+.e {
+    color: palevioletred;
+    font-style: oblique;
+}
+
+.center-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 20%;
+}
+
+.N {
+    corner-block-end-shape: initial;
+    font-display: block;
+    text-align: center;
+}
+
+.r {
+    list-style-type: none;
+}
+
+.k {
+    list-style-type: none;
+}
